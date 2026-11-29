@@ -64,6 +64,13 @@
       "when": 1795067298538,
       "tag": "0008_admin_delete_investment_without_refund",
       "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "7",
+      "when": 1795941628714,
+      "tag": "0009_harden_site_settings_and_app_files_rls",
+      "breakpoints": true
     }
   ]
 }
